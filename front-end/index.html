@@ -1,0 +1,39 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Corses App</h1>
+    <form id="form">
+    <div>
+        <label for="title">Course title</label>
+        <input type="text" id="title" name="title">
+    </div>
+     <div>
+        <label for="teacher">Course title</label>
+        <input type="text" id="teacher" name="teacher">
+    </div>
+    <button id="createBtn">Create course</button>
+    <button id="updateBtn" type="button">Update course</button>
+    </form>
+    <div id="container">
+        <table id="myTable" border="1">
+            <thead>
+                <tr>
+                    <th>Nr.</th>
+                    <th>Course Title</th>
+                    <th>Course Teacher</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody">
+                <!-- data about to courses will be here with JS -->
+            </tbody>
+        </table>
+    </div>
+
+    <h2 id="message"></h2>
+    <script src="script.js"></script>
+</body>
+</html>
