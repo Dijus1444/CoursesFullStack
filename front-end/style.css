@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body {
+    background: #dfe1e3;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+
+h1 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+
+form {
+    background: #fff;
+    padding: 20px 25px;
+    width: 350px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+form div {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #444;
+}
+
+input {
+    padding: 8px 10px;
+    border: solid #ccc;
+    transition: 0.2s;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    margin-right: 10px;
+    transition: 0.25s;
+}
+
+#createBtn {
+    background: #2ecc71;
+    color: white;
+}
+
+#createBtn:hover {
+    background: #27ae60;
+}
+
+#updateBtn {
+    background: #f39c12;
+    color: white;
+}
+
+#updateBtn:hover {
+    background: #d68910;
+}
+
+
+#container {
+    width: 80%;
+    max-width: 700px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+thead {
+    background: #2980b9;
+    color: white;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+tbody tr:hover {
+    background: #f1f1f1;
+}
+
+h2#message {
+    margin-top: 20px;
+    color: #27ae60;
+    font-weight: 600;
+    height: 24px;
+}
